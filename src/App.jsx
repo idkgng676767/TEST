@@ -481,8 +481,15 @@ function App() {
                       <p className="runbook-desc">Scan for constraint breaches.</p>
                     </div>
                   </div>
-                  <div className="runbook-step">
+                   <div className="runbook-step">
                     <span className="runbook-id">03</span>
+                    <div>
+                      <p className="runbook-name">Error Scan & Perfection</p>
+                      <p className="runbook-desc">Fix runtime, logic errors and smooth over</p>
+                    </div>
+                  </div>
+                  <div className="runbook-step">
+                    <span className="runbook-id">04</span>
                     <div>
                       <p className="runbook-name">Execute</p>
                       <p className="runbook-desc">Deploy and monitor.</p>

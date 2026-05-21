@@ -409,7 +409,7 @@ main {
 .status-pill {
   padding: 4px 10px;
   border-radius: 999px;
-  background: rgba(79, 227, 194, 0.14);
+  background: rgba(149, 21, 172, 0.14);
   color: var(--success);
   font-size: 0.75rem;
   text-transform: uppercase;

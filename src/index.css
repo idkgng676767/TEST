@@ -1015,6 +1015,12 @@ main {
   flex-wrap: wrap;
 }
 
+.david-ai-ad {
+  text-emphasis-color: var(--accent);
+  display: flex;
+  gap: 12px;
+}
+
 @keyframes float {
   0% {
     transform: translateY(0px);

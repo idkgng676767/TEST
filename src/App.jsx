@@ -57,6 +57,7 @@ function App() {
           <section className="hero">
             <div className="hero-copy">
               <div className="pill">Neural command intel</div>
+              <div className="david-ai-ad">Built with David AI</div>
               <h1>David AI, a god tier AI command center for realtime cognition.</h1>
               <p>
                 Unite chat, agents, benchmarks, and automation into one luminous
@@ -256,7 +257,7 @@ function App() {
                 <p className="model-desc">Vision, speech, and tactile fusion.</p>
                 <div className="benchmark">
                   <span>Vision</span>
-                  <div className="bar bar-91" />
+                  <div className="bar bar-100" />
                   <span>91.6</span>
                 </div>
                 <div className="benchmark">

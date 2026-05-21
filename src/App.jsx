@@ -86,6 +86,7 @@ function App() {
                   <span className="stat-label">Trust score</span>
                   <span className="stat-value">99.2</span>
                   <span className="stat-note">Policy locked</span>
+                  <span className="stat-note2">Off by 0.8 becuase of beginning</span>
                 </div>
               </div>
             </div>

@@ -526,12 +526,12 @@ function App() {
                     <span>Context windows</span>
                     <strong>32 active</strong>
                   </div>
-                  <div className="matrix-row">
-                    <span>Memory locks</span>
-                    <strong>100%</strong>
-                  </div>
                 </div>
                 <div className="matrix-grid">
+                  <span className="matrix-cell" />
+                  <span className="matrix-cell" />
+                  <span className="matrix-cell" />
+                  <span className="matrix-cell" />
                   <span className="matrix-cell" />
                   <span className="matrix-cell" />
                   <span className="matrix-cell" />

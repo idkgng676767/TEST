@@ -11,7 +11,7 @@
   --text-primary: #f7f2ff;
   --text-secondary: #c2b6df;
   --text-muted: #7f6aa8;
-  --success: #4fe3c2;
+  --success: #d090f2;
   --warning: #ffcf6b;
   --cool: #79b8ff;
   --radius-xl: 28px;
@@ -602,7 +602,7 @@ main {
 
 .agent-status.good {
   color: var(--success);
-  border-color: rgba(79, 227, 194, 0.35);
+  border-color: var(--success);
 }
 
 .agent-status.warm {

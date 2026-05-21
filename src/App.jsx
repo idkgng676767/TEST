@@ -1,3 +1,5 @@
+import { ssrExportAllKey } from "vite/module-runner"
+
 function App() {
   return (
     <div className="app-shell">
@@ -54,7 +56,7 @@ function App() {
         <main>
           <section className="hero">
             <div className="hero-copy">
-              <div className="pill">Neural command layer</div>
+              <div className="pill">Neural command intel</div>
               <h1>David AI, a god tier AI command center for realtime cognition.</h1>
               <p>
                 Unite chat, agents, benchmarks, and automation into one luminous
@@ -62,7 +64,7 @@ function App() {
                 single heavenly interface.
               </p>
               <div className="hero-actions">
-                <button className="primary" type="button">
+                <button className="primary" type="button" onTouchMove={ssrExportAllKey}>
                   Enter David AI
                 </button>
                 <button className="ghost" type="button">
@@ -109,7 +111,7 @@ function App() {
                 </div>
                 <div className="panel-metric">
                   <span className="metric-label">Memory</span>
-                  <span className="metric-value">12.6TB</span>
+                  <span className="metric-value">1.2TB</span>
                   <span className="metric-trend">Stable</span>
                 </div>
                 <div className="panel-metric">
